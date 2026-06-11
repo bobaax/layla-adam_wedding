@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wedding Invitation – Adam & Layla</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ══════════════ ENVELOPE SCENE ══════════════ -->
+  <div id="envelope-scene" class="scene active">
+    <div class="petals-bg"></div>
+    <div class="envelope-wrapper">
+      <div id="envelope" class="envelope">
+        <!-- Envelope back -->
+        <div class="env-back"></div>
+        <!-- Flap -->
+        <div class="env-flap"></div>
+        <!-- Envelope front -->
+        <div class="env-front">
+          <div class="wax-seal" id="wax-seal">
+            <span>&#10022;</span>
+          </div>
+        </div>
+        <!-- Letter inside -->
+        <div class="env-letter" id="letter">
+          <div class="letter-content">
+            <p class="letter-small">Together with their families</p>
+            <h1 class="letter-names">Adam Al-Rashidi<br/><span class="amp">&</span><br/>Layla Mansour</h1>
+            <p class="letter-invite">joyfully invite you to celebrate their wedding</p>
+            <div class="std-badge">Save the Date</div>
+          </div>
+        </div>
+      </div>
+      <p class="tap-hint" id="tap-hint">Click the envelope to open ✦</p>
+      <button class="open-btn" id="open-btn">Open Invitation</button>
+    </div>
+  </div>
+
+  <!-- ══════════════ WEDDING PAGE ══════════════ -->
+  <div id="wedding-page" class="scene">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-ornament top"></div>
+      <p class="hero-eyebrow">Save the Date</p>
+      <p class="hero-sub">For the Wedding of</p>
+      <h2 class="hero-groom">Adam Al-Rashidi</h2>
+      <div class="hero-and">and</div>
+      <h2 class="hero-bride">Layla Mansour</h2>
+      <div class="hero-ornament bottom"></div>
+    </section>
+
+    <!-- Venue -->
+    <section class="venue-section">
+      <div class="section-line"></div>
+      <h3 class="section-title">The Venue</h3>
+      <p class="venue-name">Roses Palace Ballroom</p>
+      <p class="venue-addr">12 Garden Boulevard, Cairo, Egypt</p>
+      <div class="section-line"></div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown-section">
+      <h3 class="section-title">Counting Down</h3>
+      <div class="countdown" id="countdown">
+        <div class="cd-unit"><span id="cd-days">00</span><label>Days</label></div>
+        <div class="cd-sep">✦</div>
+        <div class="cd-unit"><span id="cd-hours">00</span><label>Hours</label></div>
+        <div class="cd-sep">✦</div>
+        <div class="cd-unit"><span id="cd-mins">00</span><label>Minutes</label></div>
+        <div class="cd-sep">✦</div>
+        <div class="cd-unit"><span id="cd-secs">00</span><label>Seconds</label></div>
+      </div>
+      <p class="wedding-date-label">Saturday, 14th June 2025 · 7:00 PM</p>
+    </section>
+
+    <!-- Couple Photo -->
+    <section class="photo-section">
+      <div class="photo-frame">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Adam & Layla" class="couple-photo"/>
+        <div class="photo-caption">Adam & Layla</div>
+      </div>
+    </section>
+
+    <!-- Love Story -->
+    <section class="story-section">
+      <h3 class="section-title">Our Love Story</h3>
+      <div class="timeline">
+
+        <div class="tl-item left">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2021</span>
+            <h4>First Meeting</h4>
+            <p>A chance encounter at a mutual friend's gathering that neither of them planned — but fate had other ideas.</p>
+          </div>
+        </div>
+
+        <div class="tl-item right">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2022</span>
+            <h4>The Proposal</h4>
+            <p>Under a sky full of stars by the Nile, Adam got down on one knee and asked the question that changed everything.</p>
+          </div>
+        </div>
+
+        <div class="tl-item left">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2023</span>
+            <h4>Engagement</h4>
+            <p>Surrounded by family and flowers, they celebrated their love and promised to walk life's path together.</p>
+          </div>
+        </div>
+
+        <div class="tl-item right">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2025</span>
+            <h4>Wedding Day ✦</h4>
+            <p>Now they invite you to witness the most beautiful chapter of their story — the beginning of forever.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Our Memories -->
+    <section class="memories-section">
+      <h3 class="section-title">Our Memories</h3>
+      <div class="carousel-wrapper">
+        <button class="car-btn prev" id="prev-btn">&#8592;</button>
+        <div class="carousel" id="carousel">
+          <div class="carousel-track" id="carousel-track">
+
+            <div class="car-slide">
+              <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=80" alt="Memory 1"/>
+              <p>First Dance Practice</p>
+            </div>
+            <div class="car-slide">
+              <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&q=80" alt="Memory 2"/>
+              <p>Engagement Evening</p>
+            </div>
+            <div class="car-slide">
+              <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Memory 3"/>
+              <p>Weekend Getaway</p>
+            </div>
+            <div class="car-slide">
+              <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&q=80" alt="Memory 4"/>
+              <p>Family Gathering</p>
+            </div>
+            <div class="car-slide">
+              <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=600&q=80" alt="Memory 5"/>
+              <p>The Big Proposal</p>
+            </div>
+
+          </div>
+        </div>
+        <button class="car-btn next" id="next-btn">&#8594;</button>
+      </div>
+      <div class="car-dots" id="car-dots"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-ornament">✦ ✦ ✦</div>
+      <p class="footer-text">Crafted with Love</p>
+      <p class="footer-names">Adam & Layla · 2025</p>
+    </footer>
+
+  </div><!-- /wedding-page -->
+
+  <script src="script.js"></script>
+</body>
+</html>
